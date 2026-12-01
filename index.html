@@ -4,16 +4,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AMSR</title>
+  <title>Animal Medical Services of The Rockies | Equine Sports Medicine</title>
   <meta name="description"
-    content="One sentence about what this business does and who for. Search results show it; write it." />
-
-  <!-- What a link preview shows in a chat. og:image needs a full https
-         address to an image, so add it once you have one published. -->
+    content="Personal equine sports medicine, yearly wellness checks, necessary vaccines, and ambulatory veterinary care with Dr. Karen Riedlinger in Wellington and Northern Colorado." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Atrium — change this to your business" />
+  <meta property="og:title" content="Animal Medical Services of The Rockies" />
   <meta property="og:description"
-    content="One sentence about what this business does and who for. Search results show it; write it." />
+    content="Personal equine sports medicine, yearly wellness checks, necessary vaccines, and ambulatory veterinary care with Dr. Karen Riedlinger in Wellington and Northern Colorado." />
 
   <!-- Tailwind and daisyUI, no build step. Open this file with Live Server.
          Tailwind's browser build is for development only; Unit 8 replaces it.
@@ -36,13 +33,11 @@
   <!-- THEME: data-theme on <html>, on every page. Try winter, nord, lofi. -->
   <a class="skip-link btn btn-primary" href="#main">Skip to content</a>
   <!-- ===== NAV ===== -->
-  <!-- The nav is on each page twice, wide and phone: change one, change all. -->
+
   <nav data-sticky-nav
     class="navbar bg-base-100/85 backdrop-blur sticky top-0 z-30 px-4 md:px-8 border-b border-base-content/10"
     aria-label="Main">
     <div class="navbar-start w-auto shrink-0">
-      <!-- The logo, an inline SVG that recolors with the theme. Swap it for your
-             Unit 5 logo, and img/favicon.svg with it. -->
       <a class="flex items-center gap-2 text-xl font-extrabold tracking-tight" href="index.html">
         <svg class="size-8 text-primary" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="2" />
@@ -53,45 +48,32 @@
       </a>
     </div>
     <div class="navbar-end flex-1 w-auto gap-2">
-      <!-- ===== HOMES MENU (wide screens) ===== -->
-      <!-- Each home page has its own hero. Keep the one you like best
-             as index.html, then delete the rest and this dropdown. -->
-
-      <!-- ===== END HOMES MENU (wide screens) ===== -->
-      <!-- ===== LINKS (wide screens) ===== -->
       <ul class="menu menu-horizontal hidden lg:flex gap-1 text-base">
-        <li><a href="services.html">Services</a></li>
-        <li><a href="work.html">Work</a></li>
-        <li><a href="services.html#pricing">Pricing</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="elements.html">Elements</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Dr. Riedlinger</a></li>
+        <li><a href="#diagnostics">Diagnostics</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
-      <!-- ===== END LINKS (wide screens) ===== -->
-      <a class="btn btn-primary btn-sm md:btn-md" href="contact.html">Talk to us</a>
-      <!-- ===== PHONE MENU ===== -->
+      <a class="btn btn-primary btn-sm md:btn-md" href="contact.html">Request Appointment</a>
+
       <details class="dropdown dropdown-end lg:hidden">
-        <summary class="btn btn-ghost text-inherit btn-square" aria-label="Site pages"><svg class="size-6"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round" aria-hidden="true">
+        <summary class="btn btn-ghost text-inherit btn-square" aria-label="Site pages">
+          <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M4 5h16" />
             <path d="M4 12h16" />
             <path d="M4 19h16" />
-          </svg></summary>
+          </svg>
+        </summary>
         <ul
           class="menu dropdown-content bg-base-100 text-base-content border border-base-content/10 rounded-box z-40 mt-3 w-56 p-2 shadow-xl text-base">
-          <li class="menu-title">Homes</li>
-          <li><a href="index.html" aria-current="page">Home 1</a></li>
-          <li><a href="index-2.html">Home 2</a></li>
-          <li><a href="index-3.html">Home 3</a></li>
-          <li class="menu-title">Pages</li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="services.html#pricing">Pricing</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="elements.html">Elements</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Dr. Riedlinger</a></li>
+          <li><a href="#diagnostics">Diagnostics</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="contact.html">Request Appointment</a></li>
         </ul>
       </details>
-      <!-- ===== END PHONE MENU ===== -->
     </div>
   </nav>
   <!-- ===== END NAV ===== -->
@@ -106,7 +88,7 @@
         <p
           class="inline-flex items-center gap-2 rounded-full border border-base-content/15 bg-base-100 px-4 py-1.5 text-sm font-semibold mb-6">
           <span class="size-2 rounded-full bg-success" aria-hidden="true"></span>
-          Equine Veterinarian
+          Equine Sports Medicine &amp; Wellness · Wellington, CO
         </p>
         <h1
           class="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-[1.02] tracking-tight mb-8 max-w-5xl text-green">
@@ -114,9 +96,8 @@
         </h1>
         <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-end">
           <p class="md:col-span-7 text-xl md:text-2xl opacity-80 max-w-2xl">
-            My clients are local people that want the gold standard of care for their horses and that is what they
-            recieve with a full service equine veterinary practice focusing on comprehensive care from nutrition,
-            preventative medicine to sports medicine.
+            Care for the horse, support for the performance. Personal equine sports medicine, yearly wellness checks,
+            necessary vaccines, and ambulatory care with Dr. Karen Riedlinger across Wellington and Northern Colorado.
           </p>
           <div class="md:col-span-5">
             <div class="flex flex-wrap gap-x-6 gap-y-4 items-center">
@@ -142,12 +123,12 @@
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="10" />
               <path d="m16 9-5.5 5.5L8 12" />
-            </svg>Comprehensive Care</li>
+            </svg>Yearly Checks &amp; Vaccines</li>
           <li class="flex items-center gap-2"><svg class="size-4 text-success" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="10" />
               <path d="m16 9-5.5 5.5L8 12" />
-            </svg> By appointment</li>
+            </svg> Monday-Friday By Appointment</li>
         </ul>
       </div>
 
@@ -155,53 +136,20 @@
         <figure class="relative">
           <img class="rounded-3xl shadow-2xl w-full aspect-[4/3] md:aspect-[21/9] object-cover object-[50%_75%]"
             src="img/AMSR logo.png" width="1920" height="1080" fetchpriority="high"
-            alt="A quiet open office: long desks, glass walls, one person at work" />
-          <div
-            class="card bg-base-100 shadow-xl absolute -left-2 md:-left-8 top-6 md:top-10 w-56 md:w-60 hidden sm:flex"
-            aria-hidden="true">
-          </div>
+            alt="Animal Medical Services of The Rockies Logo" />
         </figure>
       </div>
     </header>
     <!-- ===== END HERO ===== -->
 
-    <!-- ===== PROOF ===== -->
-    <!-- Real client names only. None you may use yet? Delete this section.
-           data-marquee makes the names drift; delete it and they sit still. -->
-    <section class="border-y border-base-content/10 bg-base-200/60" aria-labelledby="clients-title">
-      <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center gap-x-10 gap-y-4">
-        <h2 id="clients-title" class="text-xs font-bold uppercase tracking-widest shrink-0">Worked with</h2>
-        <div class="marquee flex-1 min-w-0 w-full" id="clients" data-marquee>
-          <div class="marquee-track">
-            <ul class="text-xl font-extrabold tracking-tight">
-              <li>Client One</li>
-              <li>Client Two</li>
-              <li>Client Three</li>
-              <li>Client Four</li>
-              <li>Client Five</li>
-              <li>Client Six</li>
-            </ul>
-          </div>
-        </div>
-        <button class="btn btn-ghost btn-circle btn-sm shrink-0" type="button" data-marquee-pause
-          aria-controls="clients" hidden aria-pressed="false" aria-label="Pause the client names"><svg
-            class="size-4 i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <rect x="6" y="4" width="4" height="16" rx="1" />
-            <rect x="14" y="4" width="4" height="16" rx="1" />
-          </svg><svg class="size-4 i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" />
-          </svg></button>
-      </div>
-    </section>
-    <!-- ===== END PROOF ===== -->
-
     <!-- ===== SERVICES ===== -->
     <!-- Three, and parallel: same shape, same length of description. -->
     <section id="services" class="px-6 py-20 md:py-28 max-w-6xl mx-auto">
       <div class="max-w-2xl mb-14">
-        <p class="text-primary font-bold uppercase tracking-widest text-xs mb-3">What we do</p>
-        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">Three things, done properly</h2>
-        <p class="text-lg opacity-80">Two sentences. What connects these three, and what you deliberately do not do.</p>
+        <p class="text-primary font-bold uppercase tracking-widest text-xs mb-3">The Performance Horse, First</p>
+        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">Thoughtful Care, Focused on Performance</h2>
+        <p class="text-lg opacity-80">Always accepting new clients—especially for sports medicine—while offering
+          yearly checks, necessary vaccines, and everyday preventive care alongside performance maintenance.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -215,15 +163,9 @@
                 <circle cx="12" cy="12" r="6" />
                 <circle cx="12" cy="12" r="2" />
               </svg></span>
-            <h3 class="card-title">First service</h3>
-            <p class="opacity-80">Two sentences. What the client gets, and how long it takes.</p>
-            <a class="link link-primary font-semibold inline-flex items-center gap-1 mt-2"
-              href="services.html#first">How it works <svg class="size-4" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg></a>
+            <h3 class="card-title">Equine Sports Medicine</h3>
+            <p class="opacity-80">Targeted lameness exams when movement or performance changes, paired with joint
+              injections, biologic therapy, and shockwave therapy for peak athletic support.</p>
           </div>
         </article>
         <article class="card bg-base-100 border border-base-content/10 hover:shadow-xl hover:-translate-y-1 transition"
@@ -237,15 +179,9 @@
                 <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
                 <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
               </svg></span>
-            <h3 class="card-title">Second service</h3>
-            <p class="opacity-80">Two sentences. What the client gets, and how long it takes.</p>
-            <a class="link link-primary font-semibold inline-flex items-center gap-1 mt-2"
-              href="services.html#second">How it works <svg class="size-4" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg></a>
+            <h3 class="card-title">Complementary &amp; Diagnostics</h3>
+            <p class="opacity-80">Whole-horse maintenance integrating veterinary acupuncture and chiropractic care,
+              backed by on-farm digital ultrasound and digital radiography.</p>
           </div>
         </article>
         <article class="card bg-base-100 border border-base-content/10 hover:shadow-xl hover:-translate-y-1 transition"
@@ -257,15 +193,9 @@
                 <path d="M3 3v16a2 2 0 0 0 2 2h16" />
                 <path d="m19 9-5 5-4-4-3 3" />
               </svg></span>
-            <h3 class="card-title">Third service</h3>
-            <p class="opacity-80">Two sentences. What the client gets, and how long it takes.</p>
-            <a class="link link-primary font-semibold inline-flex items-center gap-1 mt-2"
-              href="services.html#third">How it works <svg class="size-4" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg></a>
+            <h3 class="card-title">Yearly Checks &amp; Necessary Vaccines</h3>
+            <p class="opacity-80">Everyday preventive care remains part of the picture, including comprehensive yearly
+              wellness checks, all necessary core and lifestyle vaccines, and routine equine dentistry.</p>
           </div>
         </article>
       </div>
@@ -274,19 +204,19 @@
 
     <!-- ===== NUMBERS ===== -->
     <!-- Three numbers you can defend, or delete them. -->
-    <section class="bg-neutral text-neutral-content" aria-label="In numbers">
+    <section class="bg-neutral text-neutral-content" aria-label="Practice highlights">
       <div class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 sm:grid-cols-3 gap-10 text-center">
         <div>
-          <p class="text-5xl md:text-6xl font-extrabold mb-2" data-count>00</p>
-          <p>What this number counts</p>
+          <p class="text-5xl md:text-6xl font-extrabold mb-2">1</p>
+          <p>Dedicated Solo Veterinarian</p>
         </div>
         <div>
-          <p class="text-5xl md:text-6xl font-extrabold mb-2" data-count>00%</p>
-          <p>What this number counts</p>
+          <p class="text-5xl md:text-6xl font-extrabold mb-2">CSU</p>
+          <p>Rodeo Team Equine Care</p>
         </div>
         <div>
-          <p class="text-5xl md:text-6xl font-extrabold mb-2" data-count>00</p>
-          <p>What this number counts</p>
+          <p class="text-5xl md:text-6xl font-extrabold mb-2">Mon–Fri</p>
+          <p>Ambulatory Barn Appointments</p>
         </div>
       </div>
     </section>
