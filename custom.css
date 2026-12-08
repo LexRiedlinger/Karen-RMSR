@@ -12,6 +12,7 @@ Colors
 
 }
 
+
 .text-primary {
   color: var(--color-purple);
 }
@@ -22,8 +23,4 @@ Colors
 
 .text-base-content {
   color: var(--color-green);
-}
-
-header h1 {
-  color: pink;
 }
