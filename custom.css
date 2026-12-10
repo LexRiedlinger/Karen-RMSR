@@ -1,5 +1,5 @@
 /***
-Colors
+COLORS
 https://coolors.co/6fc993-9d8a65-e9e0b2-a688ce-8f63f4
 Colors
 ***/
@@ -9,7 +9,6 @@ Colors
   --color-tan: #e9e0b2;
   --color-light: #a688ce;
   --color-purple: #8f63f4;
-
 }
 
 
@@ -18,9 +17,23 @@ Colors
 }
 
 .text-green {
-  color: var(--color-green) !important;
-}
-
-.text-base-content {
   color: var(--color-green);
 }
+
+header h1 {
+  color: var(--color-green);
+}
+
+/******** HERO ********/
+/******** HERO ********/
+/******** HERO ********/
+
+header h1 {
+  font-family: cursive;
+}
+
+
+
+/***** NAV BAR ********/
+/***** NAV BAR ********/
+/***** NAV BAR ********/
